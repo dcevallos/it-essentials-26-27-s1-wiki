@@ -1,11 +1,11 @@
 # Personages
 
-De belangrijkste personages uit dit universum.
-
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
+De belangrijkste personages uit The Lord of the Rings.
 
 | Naam | Rol | Eerste verschijning |
 |---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Frodo Balings | Hobbit en drager van de Ene Ring | The Fellowship of the Ring |
+| Gandalf | Tovenaar en raadgever van het reisgezelschap | The Fellowship of the Ring |
+| Aragorn | Doler en erfgenaam van de troon van Gondor | The Fellowship of the Ring |
+| Éowyn | Schildmaagd van Rohan | The Two Towers |
+| Faramir | Kapitein van Gondor en broer van Boromir | The Two Towers |
